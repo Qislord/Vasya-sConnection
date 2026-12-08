@@ -1,0 +1,26 @@
+# Secrets — never commit real values
+.env
+.env.*
+!.env.example
+
+# Rust
+/target/
+**/target/
+
+# Flutter / Dart
+.dart_tool/
+build/
+.flutter-plugins
+.flutter-plugins-dependencies
+
+# IDE / OS
+.idea/
+.vscode/
+Thumbs.db
+.DS_Store
+
+# Logs / local data
+*.log
+*.sqlite
+*.sqlite3
+/data/
